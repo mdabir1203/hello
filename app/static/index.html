@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Deployment Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Task Deployment Planner</h1>
+      <p>Select up to 100 tasks and map each one to a proxy before triggering a deployment.</p>
+    </header>
+
+    <main>
+      <section class="controls">
+        <button id="select-all">Select First 100 Tasks</button>
+        <button id="clear-selection">Clear Selection</button>
+        <button id="deploy">Deploy Selected</button>
+        <span id="status"></span>
+      </section>
+
+      <section class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Select</th>
+              <th>Task</th>
+              <th>Description</th>
+              <th>Proxy</th>
+            </tr>
+          </thead>
+          <tbody id="task-table-body"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
+

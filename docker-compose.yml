@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  task-deployment-planner:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+    container_name: task-deployment-planner
+    ports:
+      - "8000:8000"
+    environment:
+      - FLASK_APP=app.py
+      - FLASK_RUN_HOST=0.0.0.0
+      - FLASK_RUN_PORT=8000
+      - IP_DATA_DIR=/data
+      - IP_FILE_NAME=ip_addresses.csv
+      - MAX_TASKS=100
+    volumes:
+      # Mount your IP file here - adjust path for your system
+      - ./app/data/ip_addresses.csv:/data/ip_addresses.csv:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/tasks"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+

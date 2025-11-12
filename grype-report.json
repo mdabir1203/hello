@@ -1,0 +1,367 @@
+{
+  "descriptor": {
+    "configuration": {
+      "SortBy": {
+        "sort-by": "risk"
+      },
+      "add-cpes-if-none": false,
+      "by-cve": false,
+      "check-for-app-update": true,
+      "db": {
+        "auto-update": true,
+        "ca-cert": "",
+        "cache-dir": "/home/runner/.cache/grype/db",
+        "max-allowed-built-age": 432000000000000,
+        "max-update-check-frequency": 7200000000000,
+        "require-update-check": false,
+        "update-available-timeout": 30000000000,
+        "update-download-timeout": 300000000000,
+        "update-url": "https://grype.anchore.io/databases",
+        "validate-age": true,
+        "validate-by-hash-on-start": true
+      },
+      "default-image-pull-source": "",
+      "dev": {
+        "db": {
+          "debug": false
+        }
+      },
+      "distro": "",
+      "exclude": [],
+      "exp": {},
+      "externalSources": {
+        "enable": false,
+        "maven": {
+          "baseUrl": "https://search.maven.org/solrsearch/select",
+          "rateLimit": 300000000,
+          "searchUpstreamBySha1": true
+        }
+      },
+      "fail-on-severity": "",
+      "file": "/home/runner/work/ShadowMap/ShadowMap/grype-report.json",
+      "fix-channel": {
+        "redhat-eus": {
+          "apply": "auto",
+          "versions": ">= 8.0"
+        }
+      },
+      "ignore": [
+        {
+          "fix-state": "",
+          "include-aliases": false,
+          "match-type": "exact-indirect-match",
+          "namespace": "",
+          "package": {
+            "language": "",
+            "location": "",
+            "name": "kernel-headers",
+            "type": "rpm",
+            "upstream-name": "kernel",
+            "version": ""
+          },
+          "reason": "",
+          "vex-justification": "",
+          "vex-status": "",
+          "vulnerability": ""
+        },
+        {
+          "fix-state": "",
+          "include-aliases": false,
+          "match-type": "exact-indirect-match",
+          "namespace": "",
+          "package": {
+            "language": "",
+            "location": "",
+            "name": "linux(-.*)?-headers-.*",
+            "type": "deb",
+            "upstream-name": "linux.*",
+            "version": ""
+          },
+          "reason": "",
+          "vex-justification": "",
+          "vex-status": "",
+          "vulnerability": ""
+        },
+        {
+          "fix-state": "",
+          "include-aliases": false,
+          "match-type": "exact-indirect-match",
+          "namespace": "",
+          "package": {
+            "language": "",
+            "location": "",
+            "name": "linux-libc-dev",
+            "type": "deb",
+            "upstream-name": "linux",
+            "version": ""
+          },
+          "reason": "",
+          "vex-justification": "",
+          "vex-status": "",
+          "vulnerability": ""
+        }
+      ],
+      "ignore-wontfix": "",
+      "match": {
+        "dotnet": {
+          "using-cpes": false
+        },
+        "golang": {
+          "allow-main-module-pseudo-version-comparison": false,
+          "always-use-cpe-for-stdlib": true,
+          "using-cpes": false
+        },
+        "java": {
+          "using-cpes": false
+        },
+        "javascript": {
+          "using-cpes": false
+        },
+        "jvm": {
+          "using-cpes": true
+        },
+        "python": {
+          "using-cpes": false
+        },
+        "ruby": {
+          "using-cpes": false
+        },
+        "rust": {
+          "using-cpes": false
+        },
+        "stock": {
+          "using-cpes": true
+        }
+      },
+      "match-upstream-kernel-headers": false,
+      "name": "",
+      "only-fixed": false,
+      "only-notfixed": false,
+      "output": [
+        "json"
+      ],
+      "output-template-file": "",
+      "platform": "",
+      "pretty": false,
+      "registry": {
+        "auth": null,
+        "ca-cert": "",
+        "insecure-skip-tls-verify": false,
+        "insecure-use-http": false
+      },
+      "search": {
+        "indexed-archives": true,
+        "scope": "squashed",
+        "unindexed-archives": false
+      },
+      "show-suppressed": false,
+      "timestamp": true,
+      "vex-add": [],
+      "vex-documents": []
+    },
+    "db": {
+      "providers": {
+        "alpine": {
+          "captured": "2025-09-29T01:31:30Z",
+          "input": "xxh64:edaa0e60fa4a1c02"
+        },
+        "amazon": {
+          "captured": "2025-09-29T01:31:44Z",
+          "input": "xxh64:8c4121ab25735e64"
+        },
+        "bitnami": {
+          "captured": "2025-09-29T01:31:24Z",
+          "input": "xxh64:8ff70e3ddb1ac505"
+        },
+        "chainguard": {
+          "captured": "2025-09-29T01:31:28Z",
+          "input": "xxh64:c2e55d7a9bea16d5"
+        },
+        "chainguard-libraries": {
+          "captured": "2025-09-29T01:31:26Z",
+          "input": "xxh64:81d50f3a82e397d3"
+        },
+        "debian": {
+          "captured": "2025-09-29T01:31:29Z",
+          "input": "xxh64:13191c0ab3edd2c4"
+        },
+        "echo": {
+          "captured": "2025-09-29T01:31:32Z",
+          "input": "xxh64:2ad807ee248ffb2e"
+        },
+        "epss": {
+          "captured": "2025-09-29T01:31:27Z",
+          "input": "xxh64:edd4d66bb4facbeb"
+        },
+        "github": {
+          "captured": "2025-09-29T01:31:28Z",
+          "input": "xxh64:90cf28d296e1e06b"
+        },
+        "kev": {
+          "captured": "2025-09-29T01:31:23Z",
+          "input": "xxh64:e2fea312371bf49e"
+        },
+        "mariner": {
+          "captured": "2025-09-29T01:31:39Z",
+          "input": "xxh64:1ec42e9fe986e3b1"
+        },
+        "minimos": {
+          "captured": "2025-09-29T01:31:27Z",
+          "input": "xxh64:50c47661e8949df6"
+        },
+        "nvd": {
+          "captured": "2025-09-29T01:30:49Z",
+          "input": "xxh64:edf75b9cf7b97ea3"
+        },
+        "oracle": {
+          "captured": "2025-09-29T01:31:27Z",
+          "input": "xxh64:a31b083b49853d6f"
+        },
+        "rhel": {
+          "captured": "2025-09-29T01:31:53Z",
+          "input": "xxh64:fbc4a331508d36b7"
+        },
+        "sles": {
+          "captured": "2025-09-29T01:31:35Z",
+          "input": "xxh64:aa6f07336966701a"
+        },
+        "ubuntu": {
+          "captured": "2025-09-29T01:32:57Z",
+          "input": "xxh64:3ee8d4628d05d339"
+        },
+        "wolfi": {
+          "captured": "2025-09-29T01:31:31Z",
+          "input": "xxh64:022c54507c4eaa9d"
+        }
+      },
+      "status": {
+        "built": "2025-09-29T06:07:50Z",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.1_2025-09-29T01:31:23Z_1759126070.tar.zst?checksum=sha256%3A4517a0b4fa2a59e4e0e82db91053ce88b6430d7e7d60b60a9ec088e16f9d790a",
+        "path": "/home/runner/.cache/grype/db/6/vulnerability.db",
+        "schemaVersion": "v6.1.1",
+        "valid": true
+      }
+    },
+    "name": "grype",
+    "timestamp": "2025-09-29T13:12:48.716293439Z",
+    "version": "0.100.0"
+  },
+  "distro": {
+    "idLike": null,
+    "name": "",
+    "version": ""
+  },
+  "matches": [
+    {
+      "artifact": {
+        "cpes": [],
+        "id": "registry+https://github.com/rust-lang/crates.io-index#idna@0.4.0",
+        "language": "rust",
+        "licenses": [
+          "MIT OR Apache-2.0"
+        ],
+        "locations": null,
+        "name": "idna",
+        "purl": "pkg:cargo/idna@0.4.0",
+        "type": "rust-crate",
+        "upstreams": [],
+        "version": "0.4.0"
+      },
+      "matchDetails": [
+        {
+          "fix": {
+            "suggestedVersion": "1.0.0"
+          },
+          "found": {
+            "versionConstraint": "<1.0.0 (unknown)",
+            "vulnerabilityID": "GHSA-h97m-ww89-6jmq"
+          },
+          "matcher": "rust-matcher",
+          "searchedBy": {
+            "language": "rust",
+            "namespace": "github:language:rust",
+            "package": {
+              "name": "idna",
+              "version": "0.4.0"
+            }
+          },
+          "type": "exact-direct-match"
+        }
+      ],
+      "reachability": {
+        "evidence": [],
+        "status": "unknown"
+      },
+      "relatedVulnerabilities": [
+        {
+          "cvss": [
+            {
+              "metrics": {
+                "baseScore": 5.1
+              },
+              "source": "security@mozilla.org",
+              "type": "Secondary",
+              "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+              "vendorMetadata": {},
+              "version": "4.0"
+            }
+          ],
+          "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2024-12224",
+          "description": "Improper Validation of Unsafe Equivalence in punycode by the idna crate from Servo rust-url allows an attacker to create a punycode hostname that one part of a system might treat as distinct while another part of that system would treat as equivalent to another hostname.",
+          "epss": [
+            {
+              "cve": "CVE-2024-12224",
+              "date": "2025-09-28",
+              "epss": 0.00025,
+              "percentile": 0.05378
+            }
+          ],
+          "id": "CVE-2024-12224",
+          "namespace": "nvd:cpe",
+          "severity": "Medium",
+          "urls": [
+            "https://bugzilla.mozilla.org/show_bug.cgi?id=1887898",
+            "https://rustsec.org/advisories/RUSTSEC-2024-0421.html",
+            "https://bugzilla.mozilla.org/show_bug.cgi?id=1887898"
+          ]
+        }
+      ],
+      "vulnerability": {
+        "advisories": [],
+        "cvss": [],
+        "dataSource": "https://github.com/advisories/GHSA-h97m-ww89-6jmq",
+        "description": "`idna` accepts Punycode labels that do not produce any non-ASCII when decoded",
+        "epss": [
+          {
+            "cve": "CVE-2024-12224",
+            "date": "2025-09-28",
+            "epss": 0.00025,
+            "percentile": 0.05378
+          }
+        ],
+        "fix": {
+          "available": [
+            {
+              "date": "2024-12-10",
+              "kind": "first-observed",
+              "version": "1.0.0"
+            }
+          ],
+          "state": "fixed",
+          "versions": [
+            "1.0.0"
+          ]
+        },
+        "id": "GHSA-h97m-ww89-6jmq",
+        "namespace": "github:language:rust",
+        "risk": 0.0125,
+        "severity": "Medium",
+        "urls": []
+      }
+    }
+  ],
+  "source": {
+    "target": "/home/runner/work/ShadowMap/ShadowMap/shadowmap-bom.json",
+    "type": "sbom-file"
+  }
+}
